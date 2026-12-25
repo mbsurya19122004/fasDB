@@ -1,1 +1,0 @@
-/home/kashi/Desktop/Bakcodi/fasDB/target/release/fasdb: /home/kashi/Desktop/Bakcodi/fasDB/src/cache.rs /home/kashi/Desktop/Bakcodi/fasDB/src/command.rs /home/kashi/Desktop/Bakcodi/fasDB/src/main.rs /home/kashi/Desktop/Bakcodi/fasDB/src/policy.rs /home/kashi/Desktop/Bakcodi/fasDB/src/wire.rs

@@ -1,1 +1,0 @@
-{"rustc":17426544840682288873,"features":"[]","declared_features":"[\"default\", \"use_std\"]","target":3556356971060988614,"profile":9659134833999471337,"path":1003336994050853725,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/scopeguard-6e711be3528fe84a/dep-lib-scopeguard","checksum":false}}],"rustflags":[],"config":9396254390672932401,"compile_kind":0}
